@@ -1,0 +1,14 @@
+{
+  "name": "bloodlink-mern",
+  "version": "3.0.0",
+  "private": true,
+  "description": "BloodLink — Blood Donation Campaign Scheduler (CS344 Assignment 3 MERN Stack)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "test": "npm --prefix server test"
+  }
+}
